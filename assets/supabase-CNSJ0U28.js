@@ -1,0 +1,1 @@
+export{r as supabase}from"./App-DBvEn83h.js";
