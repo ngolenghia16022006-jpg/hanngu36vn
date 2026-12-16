@@ -1,0 +1,1 @@
+export{t as supabase}from"./App-Bgm09toB.js";
