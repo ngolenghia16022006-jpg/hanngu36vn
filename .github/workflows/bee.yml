@@ -4,7 +4,7 @@ on:
     branches: [main]
   workflow_dispatch:
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '2-59/5 * * * *'
 permissions:
   contents: read
 jobs:
@@ -18,4 +18,3 @@ jobs:
           fetch-depth: 1
           sparse-checkout: .github
       - run: python3 .github/bee_health.py
-
