@@ -1,0 +1,1 @@
+export{i as supabase}from"./App-Bxv3FQpb.js";
