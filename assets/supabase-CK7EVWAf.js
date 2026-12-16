@@ -1,0 +1,1 @@
+export{r as supabase}from"./App-2x9-5b3D.js";
