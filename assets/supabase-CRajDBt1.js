@@ -1,0 +1,1 @@
+export{r as supabase}from"./App-B5-jZvf1.js";
