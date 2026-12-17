@@ -1,0 +1,1 @@
+export{i as supabase}from"./App-CRo2oysD.js";
