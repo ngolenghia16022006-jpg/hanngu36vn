@@ -1,0 +1,1 @@
+export{s as supabase}from"./App-BYelKNVW.js";
