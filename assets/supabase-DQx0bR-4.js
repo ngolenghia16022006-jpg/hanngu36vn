@@ -1,0 +1,1 @@
+export{i as supabase}from"./App-D3Dmah1a.js";
